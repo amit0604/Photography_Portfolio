@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>My Gallery</title>
+        <link rel="stylesheet" href="style.css" />
+        <link rel="stylesheet" href="mediaqueries.css" />
+    </head>
+<body>
+    <nav id="desktop-nav">
+        <div class="logo"><a href="./index.html">Corina Martin</a></div>
+        <div>
+          <ul class="nav-links">
+              <li><a href="#thailand">Thailand</a></li>
+              <li><a href="#london">London</a></li>
+              <li><a href="#egypt">egypt</a></li>
+              <li><a href="#theDeadSea">The Dead Sea</a></li>
+              <li><a href="#romania">Romania</a></li>
+          </ul>
+        </div>
+      </nav>
+      <nav id="hamburger-nav">
+        <div class="logo">Corina Martin</div>
+        <div class="hamburger-menu">
+          <div class="hamburger-icon" onclick="toggleMenu()">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="menu-links">
+              <li><a href="./thailand.html" onclick="toggleMenu()">Thailand</a></li>
+              <li><a href="./london.html" onclick="toggleMenu()">London</a></li>
+              <li><a href="./egypt.html" onclick="toggleMenu()">egypt</a></li>
+              <li><a href="./theDeadSea.html" onclick="toggleMenu()">Dead Sea</a></li>
+              <li><a href="./romania.html" onclick="toggleMenu()">Romania</a></li>
+          </div>
+        </div>
+      </nav>
+      <div>
+          <div class="card" id="thailand">
+            <img src="./assets/thailand.png" alt="thailand image">
+            <div class="card-contant"><a href="./thailand.html">Thailand</a></div>
+        </div>
+        <div class="card" id="london">
+            <img src="./assets/london.png" alt="london image">
+            <div class="card-contant"><a href="./london.html">London</a></div>
+        </div>
+        <div class="card" id="egypt">
+            <img src="./assets/egypt.jpg" alt="egypt image">
+            <div class="card-contant"><a href="./egypt.html">Egypt</a></div>
+        </div>
+        <div class="card" id="theDeadSea">
+            <img src="./assets/deadSea.png" alt="">
+            <div class="card-contant"><a href="./theDeadSea.html">Dead Sea</a></div>
+        </div>
+        <div class="card" id="romania">
+            <img src="./assets/romania.jpg" alt="romania image">
+            <div class="card-contant"><a href="./romania.html">Romania</a></div>
+            </div>
+        </div>
+      <footer>
+        <nav>
+          <div class="nav-links-container">
+            <ul class="nav-links">
+              <li><a href="./index.html">About</a></li>
+              <li><a href="./index.html">Experience</a></li>
+              <li><a href="./gallery.html">Projects</a></li>
+              <li><a href="./index.html">Contact</a></li>
+            </ul>
+          </div>
+        </nav>
+        <p>Copyright &#169; 2025 AMS. All Rights Reserved.</p>
+      </footer>
+      <script src="script.js"></script>
+</body>
+</html>
